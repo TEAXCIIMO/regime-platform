@@ -3,10 +3,6 @@
 Intraday big data for cross-asset regime detection and portfolio allocation.
 The evaluation rules are fixed in [docs/protocol.md](docs/protocol.md).
 
-Parts of the HMM filtering and backtest logic are adapted from the team's earlier
-open-source regime research code. All data, features, experiments and results
-here are new.
-
 Results and discussion are in [docs/final_report.md](docs/final_report.md).
 
 ## Layout
